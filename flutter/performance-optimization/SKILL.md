@@ -1,5 +1,5 @@
 ---
-name: flutter-performance-optimization
+name: performance-optimization
 description: Find and fix frame-rate problems in a Flutter app or game on real devices, and make it scale across slow and fast CPUs and GPUs with a measured quality ladder. Use for "app is laggy", "low FPS", "jank", "optimize performance", "runs badly on old phones", shader or raster cost, or device-specific slowdowns.
 ---
 
